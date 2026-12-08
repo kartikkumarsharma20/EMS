@@ -18,7 +18,7 @@ const EditBook = () => {
   const getData = async () => {
     try {
       const res = await axios.get(
-  `http://localhost:3000/api/v1/book/${id}`
+  `https://ems-i2xh.onrender.com/api/v1/book/${id}`
 );
 
 const book = res.data.data;
@@ -55,7 +55,7 @@ setPublishedYear(book.publishedYear ?? "");
 
     try {
         await axios.put(
-  `http://localhost:3000/api/v1/book/${id}`,
+  `https://ems-i2xh.onrender.com/api/v1/book/${id}`,
   payload
 );
 

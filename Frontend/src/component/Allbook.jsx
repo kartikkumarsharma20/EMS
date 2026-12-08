@@ -9,7 +9,7 @@ const AllBook = () => {
   const getData = async () => {
     try {
       const res = await axios.get(
-  "http://localhost:3000/api/v1/book"
+  "https://ems-i2xh.onrender.com/api/v1/book"
 );
 
 setBooks(res.data.data || []);
@@ -25,7 +25,7 @@ setBooks(res.data.data || []);
   const deleteHandler = async (id) => {
     try {
       await axios.delete(
-  `http://localhost:3000/api/v1/book/${id}`
+  `https://ems-i2xh.onrender.com/api/v1/book/${id}`
 );
 
 getData();
